@@ -1,0 +1,15 @@
+[project]
+name = "read-hand-sign"
+version = "0.1.0"
+description = "Real-time hand sign and object analyzer using OpenCV, MediaPipe, and CustomTkinter"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+
+dependencies = [
+    "customtkinter>=5.2.2",
+    "cvzone>=1.6.1",
+    "mediapipe==0.10.21",
+    "numpy>=1.26,<2.0",
+    "opencv-python>=4.8",
+    "pillow>=10.0",
+]
