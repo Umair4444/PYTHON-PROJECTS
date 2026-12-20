@@ -6,37 +6,37 @@ This folder contains a step-by-step notebook series that moves from creating a S
 
 ## Contents
 
-| # | Notebook | Topic |
-|---|---|---|
-| 01 | `01_series_creation.ipynb` | Creating a Series |
-| 02 | `02(a)_series_attributes.ipynb` | Series attributes |
-| 02 | `02(b)_series_information.ipynb` | Series information methods |
-| 03 | `03_series_indexing_slicing.ipynb` | Accessing, indexing and slicing |
-| 04 | `04_series_add_update_delete.ipynb` | Adding, updating and deleting elements |
-| 05 | `05_series_arithmetic.ipynb` | Arithmetic operations |
-| 06 | `06_series_comparison_logical.ipynb` | Comparison and logical operations |
-| 07 | `07_series_filtering.ipynb` | Filtering and conditional selection |
-| 08 | `08_series_mathematical_statistics.ipynb` | Mathematical and statistical operations |
-| 09 | `09_series_cumulative_operations.ipynb` | Cumulative operations |
-| 10 | `10_series_sorting_ranking.ipynb` | Sorting and ranking |
-| 11 | `11_series_duplicates_unique.ipynb` | Duplicates and unique values |
-| 12 | `12_series_missing_values.ipynb` | Missing values |
-| 13 | `13_series_string_operations.ipynb` | String operations (`.str`) |
-| 14 | `14_series_type_conversion.ipynb` | Type conversion |
-| 15 | `15_series_applying_functions.ipynb` | Applying functions |
-| 16 | `16_series_advanced_statistics.ipynb` | Advanced statistical operations |
-| 17 | `17_series_groupby.ipynb` | GroupBy operations |
-| 18 | `18_series_window_functions.ipynb` | Window functions |
-| 19 | `19_series_datetime_operations.ipynb` | Datetime operations |
-| 20 | `20_series_index_alignment.ipynb` | Index manipulation and alignment |
-| 21 | `21_series_combining_updating.ipynb` | Combining and updating Series |
-| 22 | `22_series_conversion.ipynb` | Conversion operations |
-| 23 | `23_series_file_operations.ipynb` | File operations |
-| 24 | `24_series_categorical_operations.ipynb` | Categorical operations |
-| 25 | `25_series_advanced_methods.ipynb` | Additional advanced methods |
-| 26 | `26_series_quick_revision.ipynb` | Quick revision cheat sheet |
-| 27 | `27_series_important_differences.ipynb` | Important differences between methods |
-| 28 | `28_series_learning_order.ipynb` | Recommended learning order |
+| #   | Notebook                                  | Topic                                   |
+| --- | ----------------------------------------- | --------------------------------------- |
+| 01  | `01_series_creation.ipynb`                | Creating a Series                       |
+| 02  | `02(a)_series_attributes.ipynb`           | Series attributes                       |
+| 02  | `02(b)_series_information.ipynb`          | Series information methods              |
+| 03  | `03_series_indexing_slicing.ipynb`        | Accessing, indexing and slicing         |
+| 04  | `04_series_add_update_delete.ipynb`       | Adding, updating and deleting elements  |
+| 05  | `05_series_arithmetic.ipynb`              | Arithmetic operations                   |
+| 06  | `06_series_comparison_logical.ipynb`      | Comparison and logical operations       |
+| 07  | `07_series_filtering.ipynb`               | Filtering and conditional selection     |
+| 08  | `08_series_mathematical_statistics.ipynb` | Mathematical and statistical operations |
+| 09  | `09_series_cumulative_operations.ipynb`   | Cumulative operations                   |
+| 10  | `10_series_sorting_ranking.ipynb`         | Sorting and ranking                     |
+| 11  | `11_series_duplicates_unique.ipynb`       | Duplicates and unique values            |
+| 12  | `12_series_missing_values.ipynb`          | Missing values                          |
+| 13  | `13_series_string_operations.ipynb`       | String operations (`.str`)              |
+| 14  | `14_series_type_conversion.ipynb`         | Type conversion                         |
+| 15  | `15_series_applying_functions.ipynb`      | Applying functions                      |
+| 16  | `16_series_advanced_statistics.ipynb`     | Advanced statistical operations         |
+| 17  | `17_series_groupby.ipynb`                 | GroupBy operations                      |
+| 18  | `18_series_window_functions.ipynb`        | Window functions                        |
+| 19  | `19_series_datetime_operations.ipynb`     | Datetime operations                     |
+| 20  | `20_series_index_alignment.ipynb`         | Index manipulation and alignment        |
+| 21  | `21_series_combining_updating.ipynb`      | Combining and updating Series           |
+| 22  | `22_series_conversion.ipynb`              | Conversion operations                   |
+| 23  | `23_series_file_operations.ipynb`         | File operations                         |
+| 24  | `24_series_categorical_operations.ipynb`  | Categorical operations                  |
+| 25  | `25_series_advanced_methods.ipynb`        | Additional advanced methods             |
+| 26  | `26_series_quick_revision.ipynb`          | Quick revision cheat sheet              |
+| 27  | `27_series_important_differences.ipynb`   | Important differences between methods   |
+| 28  | `28_series_learning_order.ipynb`          | Recommended learning order              |
 
 `Series.md` is a single consolidated reference covering the same topics in one document.
 
