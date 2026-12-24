@@ -1,0 +1,36 @@
+# Core
+pandas
+numpy
+
+# Jupyter
+jupyterlab
+notebook
+ipykernel
+
+# Visualization
+matplotlib
+seaborn
+
+# Excel and ODS files
+openpyxl
+odfpy
+
+# Binary and columnar files
+pyarrow
+fastparquet
+tables
+
+# HTML, XML and markup output
+lxml
+html5lib
+beautifulsoup4
+jinja2
+tabulate
+
+# Clipboard and SQL
+pyperclip
+sqlalchemy
+
+# Statistical file formats
+pyreadstat
+pyreadr
